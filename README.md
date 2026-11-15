@@ -4,7 +4,7 @@
 ![Status](https://img.shields.io/badge/Status-RELEASE-F5A623?style=flat-square)
 
 [![CurseForge](https://img.shields.io/badge/CurseForge-download-F16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/mc-mods/hbm-spore-integration)
-[![Modrinth](https://img.shields.io/badge/Modrinth-under_review-1BD96A?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/mod/hbm-spore-integration)
+[![Modrinth](https://img.shields.io/badge/Modrinth-download-1BD96A?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/mod/hbm-spore-integration)
 
 
 
