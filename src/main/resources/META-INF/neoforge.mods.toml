@@ -91,7 +91,7 @@ This mod combines elements of the NTM: Decentralized Edition mod and the Fungal 
 [[dependencies.hbmspore]]
 modId="hbm"
 type="required"
-versionRange="[1.0.0-beta.11]"
+versionRange="[1.0.0-beta.16]"
 ordering="AFTER"
 side="BOTH"
 
