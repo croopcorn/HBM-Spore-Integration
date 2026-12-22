@@ -1,5 +1,6 @@
 package com.hbmspore.hbmsporemod;
 
+import com.hbm.hazard.HazardData;
 import com.hbm.hazard.HazardRegistry;
 import com.hbm.hazard.HazardSystem;
 import com.mojang.logging.LogUtils;
@@ -82,13 +83,13 @@ public class hbmspore {
 
 
     private static void hazardReg() {
-        HazardSystem.register(DEAD_BIOMASS_ITEM.get(), HazardRegistry.makeData(HazardRegistry.RADIATION, 1.0D));
-        HazardSystem.register(DEAD_GASTRIC_BIOMASS_ITEM.get(), HazardRegistry.makeData(HazardRegistry.RADIATION, 1.0D));
-        HazardSystem.register(DEAD_CALCIFIED_BIOMASS_ITEM.get(), HazardRegistry.makeData(HazardRegistry.RADIATION, 1.0D));
-        HazardSystem.register(DEAD_SICKEN_BIOMASS_ITEM.get(), HazardRegistry.makeData(HazardRegistry.RADIATION, 1.0D));
-        HazardSystem.register(DEAD_FREEZE_BURNED_BIOMASS_ITEM.get(), HazardRegistry.makeData(HazardRegistry.RADIATION, 1.0D));
-        HazardSystem.register(DEAD_ROOTED_BIOMASS_ITEM.get(), HazardRegistry.makeData(HazardRegistry.RADIATION, 1.0D));
-        HazardSystem.register(DEAD_CRUSTED_BILE_ITEM.get(), HazardRegistry.makeData(HazardRegistry.RADIATION, 1.0D));
+        HazardSystem.register(DEAD_BIOMASS_ITEM.get(), new HazardData().addEntry(HazardRegistry.RADIATION, 1.0D));
+        HazardSystem.register(DEAD_GASTRIC_BIOMASS_ITEM.get(), new HazardData().addEntry(HazardRegistry.RADIATION, 1.0D));
+        HazardSystem.register(DEAD_CALCIFIED_BIOMASS_ITEM.get(), new HazardData().addEntry(HazardRegistry.RADIATION, 1.0D));
+        HazardSystem.register(DEAD_SICKEN_BIOMASS_ITEM.get(), new HazardData().addEntry(HazardRegistry.RADIATION, 1.0D));
+        HazardSystem.register(DEAD_FREEZE_BURNED_BIOMASS_ITEM.get(), new HazardData().addEntry(HazardRegistry.RADIATION, 1.0D));
+        HazardSystem.register(DEAD_ROOTED_BIOMASS_ITEM.get(), new HazardData().addEntry(HazardRegistry.RADIATION, 1.0D));
+        HazardSystem.register(DEAD_CRUSTED_BILE_ITEM.get(), new HazardData().addEntry(HazardRegistry.RADIATION, 1.0D));
     }
 
 

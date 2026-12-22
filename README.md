@@ -1,5 +1,5 @@
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-62B47A?style=flat-square)](https://www.minecraft.net)
-[![NeoForge](https://img.shields.io/badge/NeoForge-21.1.238+-DF7A2A?style=flat-square)](https://neoforged.net)
+[![NeoForge](https://img.shields.io/badge/NeoForge-21.1.248+-DF7A2A?style=flat-square)](https://neoforged.net)
 [![License](https://img.shields.io/badge/License-All_rights_reserved-2F80ED?style=flat-square)](LICENSE)
 
 [![CurseForge](https://img.shields.io/badge/CurseForge-download-F16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/mc-mods/hbm-spore-integration)
@@ -9,7 +9,7 @@
 
 # HBM Spore Integration
 
-This mod combines elements of the [NTM: Decentralized Edition](https://github.com/SecretAgent12/NTM-Decentralized-Edition) mod and the [Fungal Infection: Spore](https://modrinth.com/mod/fungal-infectionspore) mod. It introduces new blocks and a radiation-based death mechanic.
+This mod combines elements of the [Fungal Infection: Spore](https://modrinth.com/mod/fungal-infectionspore) mod and NTM ([Decentralized Edition](https://github.com/SecretAgent12/NTM-Decentralized-Edition) or [Continuum](https://github.com/Warfactory-Official/NTM-Continuum)). It introduces new blocks and a radiation-based death mechanic for Spore blocks.
 
 
 
